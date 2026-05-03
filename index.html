@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="image/Logo.png">
+</head>
+
+<body class="bg-white text-gray-900">
+    <!-- Navbar -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold">
+                <span class="text-green-500">&lt;</span>
+                Chanra
+                <span class="text-green-500">/&gt;</span>
+            </h1>
+
+            <ul class="hidden md:flex gap-8">
+                <li><a href="#home" class="hover:text-green-400">Home</a></li>
+                <li><a href="#about" class="hover:text-green-400">About</a></li>
+                <li><a href="#skills" class="hover:text-green-400">Skills</a></li>
+                <li><a href="#projects" class="hover:text-green-400">Projects</a></li>
+                <li><a href="#contact" class="hover:text-green-400">Contact</a></li>
+            </ul>
+
+            <button id="menu-btn" class="md:hidden text-2xl">
+                ☰
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#home" class="block py-2">Home</a>
+            <a href="#about" class="block py-2">About</a>
+            <a href="#skills" class="block py-2">Skills</a>
+            <a href="#projects" class="block py-2">Projects</a>
+            <a href="#contact" class="block py-2">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center px-6 pt-24 overflow-hidden">
+
+        <!-- 3D Background -->
+        <div class="absolute inset-0 -z-10">
+            <div class="blob blob1"></div>
+            <div class="blob blob2"></div>
+            <div class="blob blob3"></div>
+        </div>
+
+        <!-- Content Container -->
+        <div class="relative z-10 max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+
+            <!-- Left -->
+            <div>
+                <p class="text-green-500 mb-4">Hello, I'm</p>
+
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight">
+                    Chanra
+                </h1>
+
+                <h2 class="text-2xl md:text-3xl text-gray-500 mt-4">
+                    Frontend Developer
+                </h2>
+
+                <p class="text-gray-600 mt-6 leading-8">
+                    Passionate about creating modern, responsive and user-friendly websites.
+                    Currently learning Fullstack Development.
+                </p>
+
+                <div class="flex gap-4 mt-8 flex-wrap">
+                    <a href="CV/Chory Chanra’s CV Resume.pdf" download
+                        class="px-6 py-3 bg-green-500 text-white rounded-lg hover:bg-green-600 transition">
+                        Download CV
+                    </a>
+
+                    <a href="#contact"
+                        class="px-6 py-3 border border-green-500 text-green-600 rounded-lg hover:bg-green-500 hover:text-white transition">
+                        Contact Me
+                    </a>
+                </div>
+
+                <!-- Social -->
+                <div class="flex gap-4 mt-8">
+                    <a href="https://github.com/chanrachory" target="_blank"
+                        class="text-gray-500 hover:text-green-500 transition">GitHub</a>
+
+                    <a href="#" class="text-gray-500 hover:text-green-500 transition">Facebook</a>
+
+                    <a href="#" class="text-gray-500 hover:text-green-500 transition">Telegram</a>
+                </div>
+            </div>
+
+            <!-- Right Profile Card -->
+            <div class="flex justify-center">
+                <div
+                    class="bg-white border border-gray-200 rounded-3xl p-8 w-[320px] shadow-2xl hover:scale-105 transition duration-300">
+
+                    <img src="image/Profile.png"
+                        class="w-48 h-48 rounded-full mx-auto border-4 border-green-400 object-cover">
+
+                    <div class="text-center mt-6">
+                        <h3 class="text-2xl font-bold">Chanra</h3>
+                        <p class="text-gray-500 mt-2">Web Developer</p>
+                    </div>
+
+                    <div class="grid grid-cols-3 text-center mt-8 gap-4">
+                        <div>
+                            <h4 class="font-bold text-green-500">10+</h4>
+                            <p class="text-sm text-gray-400">Projects</p>
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold text-green-500">2+</h4>
+                            <p class="text-sm text-gray-400">Years</p>
+                        </div>
+
+                        <div>
+                            <h4 class="font-bold text-green-500">100%</h4>
+                            <p class="text-sm text-gray-400">Learning</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- About -->
+    <section id="about" class="py-20 px-6 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-bold mb-10 text-green-400">About Me</h2>
+
+            <p class="text-gray-600 leading-8 text-justify indent-8">
+                Hello! My name is Chanra, and I am a passionate student developer with a strong interest in web design
+                and web development.
+                I enjoy creating modern, responsive, and user-friendly websites that provide good user experiences and
+                solve real problems.
+                My journey in programming started with learning HTML, CSS, and JavaScript, and now I am continuing to
+                improve my skills in
+                Tailwind CSS, React, PHP, and MySQL. I am always exploring new technologies and improving my coding
+                skills through practice and real projects.
+                I love turning ideas into real websites and applications, from simple portfolio websites to larger
+                systems like e-commerce platforms and POS systems.
+                My goal is to become a full-stack developer and build useful digital products that can help people and
+                businesses.
+                Besides coding, I enjoy learning English, improving problem-solving skills, and discovering new trends
+                in technology.
+                I believe that continuous learning and consistency are the keys to becoming a better developer every
+                day.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-20 px-6 bg-gray-50">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-bold mb-10 text-green-400">Skills</h2>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="card">HTML</div>
+                <div class="card">CSS</div>
+                <div class="card">JavaScript</div>
+                <div class="card">Tailwind</div>
+                <div class="card">React</div>
+                <div class="card">UX/UI Design</div>
+                <div class="card">MySQL</div>
+                <div class="card">GitHub</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold mb-10 text-green-400">Projects</h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <div class="project-card">
+                    <h3 class="text-2xl font-bold mb-4">E-commerce Website</h3>
+                    <p>Online shopping platform with responsive design.</p>
+                </div>
+
+                <div class="project-card">
+                    <h3 class="text-2xl font-bold mb-4">POS System</h3>
+                    <p>Point of sale system with product management.</p>
+                </div>
+
+                <div class="project-card">
+                    <h3 class="text-2xl font-bold mb-4">Portfolio Website</h3>
+                    <p>Personal portfolio website with animations.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 px-6 ">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl font-bold mb-8 text-green-400">Contact</h2>
+
+            <form class="space-y-4">
+                <input type="text" placeholder="Your Name" class="w-full p-4 rounded bg-white border border-gray-300">
+
+                <input type="email" placeholder="Your Email" class="w-full p-4 rounded  border border-gray-300">
+
+                <textarea rows="5" placeholder="Message"
+                    class="w-full p-4 rounded bg-white border border-gray-300"></textarea>
+
+                <button class="px-6 py-3 bg-green-500 rounded hover:bg-green-600">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-gray-50 border-t border-gray-200 mt-20">
+        <div class="max-w-6xl mx-auto px-6 py-10 grid md:grid-cols-3 gap-8">
+
+            <!-- Brand -->
+            <div>
+                <h2 class="text-2xl font-bold text-green-500">Chanra Portfolio</h2>
+                <p class="text-gray-600 mt-4 leading-7">
+                    A passionate student developer building modern and responsive websites.
+                </p>
+            </div>
+
+            <!-- Quick Links -->
+            <div>
+                <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                <ul class="space-y-2 text-gray-600">
+                    <li><a href="#home" class="hover:text-green-500">Home</a></li>
+                    <li><a href="#about" class="hover:text-green-500">About</a></li>
+                    <li><a href="#skills" class="hover:text-green-500">Skills</a></li>
+                    <li><a href="#projects" class="hover:text-green-500">Projects</a></li>
+                    <li><a href="#contact" class="hover:text-green-500">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div>
+                <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                <p class="text-gray-600">📧 chanra@email.com</p>
+                <p class="text-gray-600">📍 Phnom Penh, Cambodia</p>
+
+                <div class="flex gap-4 mt-4">
+                    <a href="#" class="text-gray-500 hover:text-green-500">GitHub</a>
+                    <a href="#" class="text-gray-500 hover:text-green-500">Facebook</a>
+                    <a href="#" class="text-gray-500 hover:text-green-500">Telegram</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom -->
+        <div class="border-t border-gray-200 text-center py-4 text-gray-500 text-sm">
+            © 2026 Chanra. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById("menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+        });
+    </script>
+</body>
+
+</html>
